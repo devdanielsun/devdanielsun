@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+My name is Daniël Geerts
+
+🔭 I’m currently working on ...
+ * [https://devdaniels.com/](https://devdaniels.com/)
+ * Home Assistant instance / home server
+
 <!--
 **devdanielsun/devdanielsun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
