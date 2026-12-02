@@ -4,7 +4,7 @@
 
 ---
 
-* 🔭 I’m currently working on [Devdaniels portfolio](https://devdaniels.com/)
+* 🔭 I’m currently working on [DevDaniels portfolio](https://devdaniels.com/)
 
 * 🌱 I’m currently learning my **Home Server / Home Assistant**
 
