@@ -6,7 +6,7 @@
 
 * 🔭 I’m currently working on [DevDaniels portfolio](https://devdaniels.com/)
 
-* 🌱 I’m currently learning my **Home Server / Home Assistant**
+* 🌱 I’m currently learning about my **Home Server / Home Assistant**
 
 * 💬 Ask me about anything [here](https://github.com/devdanielsun/devdanielsun/issues)
 
