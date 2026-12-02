@@ -30,6 +30,8 @@
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
 </p>
 
+---
+
 <p align="left">
 <a href="https://github.com/sponsors/devdanielsun" target="blank"><img align="center" src="https://img.shields.io/badge/Sponsor-devdanielsun-EA4AAA?style=flat&logo=githubsponsors&logoColor=white" alt="Sponsor me" height="40" /></a>
 </p>
